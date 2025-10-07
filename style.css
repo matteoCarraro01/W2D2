@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 300px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+
+.attaccapanni {
+    width: 100%;
+}
+
+.btnsave {
+    font-weight: 700;
+    font-size: 19px;
+    color: rgb(255, 255, 255);
+    background-color: red;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    opacity: 1;
+    padding: 15px 20px;
+    border-radius: 50px;
+}
+
+.container:hover .btnsave {
+    opacity: 1;
+
+}
+
+.sidebar-inferiore {
+    width: 100%;
+    display: flex;
+    position: absolute;
+    bottom: 30px;
+    justify-content: space-around;
+}
+
+.sidebar-inferiore div {
+    background-color: white;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+
+div.relink {
+    padding: 2px 10px;
+
+}
+
+.container:hover .sidebar-inferiore div {
+    opacity: 1;
+}
